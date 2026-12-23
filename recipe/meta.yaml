@@ -3,7 +3,7 @@
 
 package:
   name: r-recommenderlab
-  version: {{ version|replace('-', '_') }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2debac0664f2b58dbffbcf0d9b31b2d5a2d025059d3eea4cab981ec3a71e9e80
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
